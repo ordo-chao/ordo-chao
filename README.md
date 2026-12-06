@@ -50,5 +50,3 @@ contributions  2,262 (last 12 months)
 ### `~ $ contact`
 
 <a href="https://github.com/ordo-chao">GitHub</a> · <a href="https://ordochao.tech">Website</a> · <a href="https://x.com/ordo_cha0">X</a>
-
-<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
